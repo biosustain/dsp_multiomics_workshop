@@ -116,7 +116,7 @@ patients before integrating — a habit worth keeping.
 ```bash
 git clone https://github.com/biosustain/dsp_multiomics_workshop.git
 cd dsp_multiomics_workshop
-pip install jupyter pandas numpy scipy scikit-learn matplotlib seaborn networkx snfpy mofapy2 mofax
+pip install jupyter pandas numpy scipy scikit-learn matplotlib seaborn networkx "acore[all]" mofapy2 mofax
 jupyter lab
 ```
 
